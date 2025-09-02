@@ -1,0 +1,94 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.eggs/
+.venv/
+.venv*/
+venv/
+.env
+.env.*
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Build outputs
+build/
+dist/
+*.egg
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Frontend
+frontend/build/
+frontend/.cache/
+
+# Project-specific large/binary artifacts
+api/uploads/
+api/output_audio.mp3
+api/*.mp3
+api/*.wav
+api/*.ogg
+api/*.pdf
+api/*.h5
+api/*.tflite
+api/*.keras
+api/*.jpg
+api/*.jpeg
+api/*.JPG
+api/*.png
+api/*.bmp
+api/*.gif
+
+# Keep small demo assets if needed (unignore pattern examples)
+# !api/fonts/
+
+# Backups and temp
+*.bak
+*.tmp
+*.temp
+~$*
+
+# OS/FS
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
